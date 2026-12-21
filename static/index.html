@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jantri AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Jantri AI</h1>
+    <p class="muted">Sirf entertainment ke liye.</p>
+
+    <form id="birth-form">
+      <label>Naam <input id="name" required></label>
+      <label>Tareekh-e-paidaish <input id="date" type="date" required></label>
+      <label>Waqt (nahi pata to khali chhor do) <input id="time" type="time"></label>
+      <label>Shehar <select id="city"></select></label>
+      <label class="check"><input id="ayu" type="checkbox"> Ayu (umr) section bhi chahiye</label>
+      <button id="submit" type="submit">Kundli dekho</button>
+    </form>
+
+    <p id="error" class="error" hidden></p>
+    <section id="result" hidden>
+      <h2>Kundli</h2>
+      <div id="chart"></div>
+      <h2>Baba Ji ka faisla</h2>
+      <div id="reading"></div>
+      <a id="share" class="button" target="_blank" rel="noopener">WhatsApp par share karo</a>
+    </section>
+  </main>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
