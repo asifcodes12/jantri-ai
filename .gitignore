@@ -1,0 +1,7 @@
+
+.venv/
+requirements-win.txt
+.env
+__pycache__/
+*.pyc
+
